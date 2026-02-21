@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "titulo_historia": "Linguistic Analysis",
+    "autor": "Automated System",
+    "fecha": "2026-02-21"
+  },
+  "titulo": "Linguistic Analysis",
+  "conectores_logicos": [
+    {
+      "termino": "To begin with",
+      "explicacion": "Metadiscursive opening marker to start developing a complex text.",
+      "ejemplo": "\"To begin with, it is imperative to move away from binary discourses...\""
+    },
+    {
+      "termino": "Although",
+      "explicacion": "Concessive connector that admits a fact before presenting a strong nuance or contrast.",
+      "ejemplo": "\"Although automation has been a historical constant... the current speed is unprecedented.\""
+    },
+    {
+      "termino": "Nevertheless",
+      "explicacion": "Formal counter-argumentative connector to introduce an opposition to the previous thesis.",
+      "ejemplo": "\"Nevertheless, this idyllic vision often collides with a pragmatic reality...\""
+    },
+    {
+      "termino": "Incidentally",
+      "explicacion": "Digression marker used to introduce incidental or tangentially relevant information.",
+      "ejemplo": "\"Incidentally, various studies have shown that constant monitoring generates stress...\""
+    },
+    {
+      "termino": "Regarding",
+      "explicacion": "Metadiscursive focus marker that delimits the subtopic to be addressed.",
+      "ejemplo": "\"Regarding regulatory frameworks, it is urgent that states go beyond mere observation.\""
+    },
+    {
+      "termino": "After all",
+      "explicacion": "Recapitulative marker that introduces a justification based on an ultimate or essential reality.",
+      "ejemplo": "\"After all, progress is meaningless if the price is dehumanization.\""
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "To be decided / resolved",
+      "explicacion": "Verb indicating that something is being resolved or discussed in a specific arena.",
+      "ejemplo": "\"...what is being decided in data centers is not just process optimization...\""
+    },
+    {
+      "termino": "To perpetuate",
+      "explicacion": "To cause something, especially something bad, to last a long time or be eternal.",
+      "ejemplo": "\"...to ensure that the software does not perpetuate historical injustices.\""
+    },
+    {
+      "termino": "To shield oneself",
+      "explicacion": "Reflexive verb indicating the use of a reason or pretext to avoid responsibility.",
+      "ejemplo": "\"...companies often shield themselves behind the alleged neutrality of the technique.\""
+    },
+    {
+      "termino": "To go beyond / transcend",
+      "explicacion": "To go beyond the usual limits or what is considered normal.",
+      "ejemplo": "\"...it is urgent that states go beyond mere observation.\""
+    },
+    {
+      "termino": "To replicate",
+      "explicacion": "The ability to reproduce or imitate an action or function exactly.",
+      "ejemplo": "\"...skills that the machine can replicate more efficiently.\""
+    },
+    {
+      "termino": "To resign oneself",
+      "explicacion": "To accept a negative situation passively, considering it cannot be changed.",
+      "ejemplo": "\"...it is not an inevitable fate to which we must resign ourselves.\""
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "Unprecedented",
+      "explicacion": "That which occurs for the first time or has no known precedent.",
+      "ejemplo": "\"...speed and ubiquity that lack unprecedented precedents (metamorphosis).\""
+    },
+    {
+      "termino": "Idyllic",
+      "explicacion": "A situation presented as perfect or ideal, often in an unrealistic way.",
+      "ejemplo": "\"...this idyllic vision often collides with a pragmatic reality.\""
+    },
+    {
+      "termino": "Critical / Vital",
+      "explicacion": "A point or aspect that is vital, critical, or central to a matter.",
+      "ejemplo": "\"...a critical question arises.\""
+    },
+    {
+      "termino": "Inherent",
+      "explicacion": "A quality that is intrinsic to something and cannot be separated from it.",
+      "ejemplo": "\"...hiding the biases inherent to the data.\""
+    },
+    {
+      "termino": "Empathy",
+      "explicacion": "The human capacity to understand and share the feelings of others.",
+      "ejemplo": "\"...irreducibly human skills: empathy.\""
+    },
+    {
+      "termino": "Obsolete",
+      "explicacion": "That which has ceased to be useful or has been surpassed by something more modern.",
+      "ejemplo": "\"...workers who run the risk of becoming obsolete (contextual).\""
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Metamorphosis",
+      "explicacion": "A profound transformation that changes the essence or form of something.",
+      "ejemplo": "\"...constitutes a structural metamorphosis of the concept of work.\""
+    },
+    {
+      "termino": "Governance",
+      "explicacion": "The art or manner of governing that seeks effectiveness and consensus.",
+      "ejemplo": "\"...the debate must focus on governance.\""
+    },
+    {
+      "termino": "Explainability",
+      "explicacion": "The quality of a complex system to be understood and explained by humans.",
+      "ejemplo": "\"...guidelines that mandate the explainability of systems.\""
+    },
+    {
+      "termino": "Bias",
+      "explicacion": "A systematic error or prejudice that affects the neutrality of a process.",
+      "ejemplo": "\"...hiding the biases inherent to the data.\""
+    },
+    {
+      "termino": "Ubiquity",
+      "explicacion": "The capacity to be present everywhere at the same time.",
+      "ejemplo": "\"...the speed and ubiquity of current systems.\""
+    },
+    {
+      "termino": "Executioner",
+      "explicacion": "A person or thing that torments or destroys something cruelly.",
+      "ejemplo": "\"...that efficiency never becomes the executioner of well-being.\""
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "In other words",
+      "explicacion": "Explanatory reformulation function to clarify a previous concept.",
+      "ejemplo": "\"In other words, the problem is the opacity...\""
+    },
+    {
+      "termino": "To tell the truth",
+      "explicacion": "Argumentative reinforcement function that emphasizes the sincerity of the statement.",
+      "ejemplo": "\"To tell the truth, there is currently a legal gray area.\""
+    },
+    {
+      "termino": "In summary",
+      "explicacion": "Recapitulative synthesis function to condense the ideas presented.",
+      "ejemplo": "\"In summary (contextual), technology must be subordinate to dignity.\""
+    },
+    {
+      "termino": "Ultimately",
+      "explicacion": "Conclusive function that presents the final resolution of a line of reasoning.",
+      "ejemplo": "\"Ultimately, the future of work is not an inevitable fate.\""
+    }
+  ],
+  "palabras_clave": [
+    "Algorithm",
+    "work",
+    "ethics",
+    "automation",
+    "governance",
+    "transparency",
+    "bias",
+    "technology",
+    "legislation",
+    "dignity",
+    "productivity",
+    "efficiency",
+    "society",
+    "future",
+    "artificial intelligence",
+    "labor rights"
+  ],
+  "narrativa": ""
+}

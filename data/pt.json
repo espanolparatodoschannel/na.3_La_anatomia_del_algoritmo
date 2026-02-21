@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "titulo_historia": "Análise Linguística",
+    "autor": "Sistema Automatizado",
+    "fecha": "2026-02-21"
+  },
+  "titulo": "Análise Linguística",
+  "conectores_logicos": [
+    {
+      "termino": "Para começar",
+      "explicacion": "Marcador metadiscursivo de abertura para iniciar o desenvolvimento de um texto complexo.",
+      "ejemplo": "\"Para começar, é imprescindível se afastar dos discursos binários...\""
+    },
+    {
+      "termino": "Embora",
+      "explicacion": "Conector concessivo que admite um fato antes de apresentar uma matização ou contraste forte.",
+      "ejemplo": "\"Embora a automação tenha sido uma constante histórica... a velocidade atual não tem precedentes.\""
+    },
+    {
+      "termino": "No entanto",
+      "explicacion": "Conector contra-argumentativo formal para introduzir uma oposição à tese anterior.",
+      "ejemplo": "\"No entanto, essa visão idílica costuma colidir com uma realidade pragmática...\""
+    },
+    {
+      "termino": "A propósito",
+      "explicacion": "Marcador de digressão utilizado para introduzir informação incidental ou tangencial relevante.",
+      "ejemplo": "\"A propósito, diversas pesquisas têm demonstrado que a supervisão constante gera estresse...\""
+    },
+    {
+      "termino": "No que diz respeito a",
+      "explicacion": "Marcador metadiscursivo de foco que delimita o subtema que será tratado.",
+      "ejemplo": "\"No que diz respeito aos marcos regulatórios, é urgente que os estados vão além da mera observação.\""
+    },
+    {
+      "termino": "No fim das contas",
+      "explicacion": "Marcador recapitulativo que introduz uma justificativa baseada em uma realidade última ou essencial.",
+      "ejemplo": "\"No fim das contas, o progresso não tem sentido se o preço a pagar é a desumanização.\""
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "Ser decidido / Ser resolvido",
+      "explicacion": "Verbo que indica que algo está sendo resolvido ou discutido em um âmbito específico.",
+      "ejemplo": "\"...o que está sendo decidido nos centros de dados não é apenas a otimização...\""
+    },
+    {
+      "termino": "Perpetuar",
+      "explicacion": "Fazer com que algo, especialmente algo ruim, dure muito tempo ou seja eterno.",
+      "ejemplo": "\"...garantir que o software não perpetue injustiças históricas.\""
+    },
+    {
+      "termino": "Se escudar",
+      "explicacion": "Verbo reflexivo que indica usar uma razão ou pretexto para evitar uma responsabilidade.",
+      "ejemplo": "\"...as empresas costumam se escudar na suposta neutralidade da técnica.\""
+    },
+    {
+      "termino": "Transcender",
+      "explicacion": "Ir além dos limites habituais ou do que é considerado normal.",
+      "ejemplo": "\"...é urgente que os estados transcendam a mera observação.\""
+    },
+    {
+      "termino": "Reproduzir / Replicar",
+      "explicacion": "Capacidade de reproduzir ou imitar exatamente uma ação ou função.",
+      "ejemplo": "\"...competências que a máquina possa reproduzir com maior eficiência.\""
+    },
+    {
+      "termino": "Se resignar",
+      "explicacion": "Aceitar uma situação negativa de forma passiva por considerar que não pode ser mudada.",
+      "ejemplo": "\"...não é um destino inevitável ao qual devamos nos resignar.\""
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "Inédita",
+      "explicacion": "Que ocorre pela primeira vez ou que não tem precedentes conhecidos.",
+      "ejemplo": "\"...velocidade e ubiquidade que não têm precedentes inéditos (metamorfose).\""
+    },
+    {
+      "termino": "Idílica",
+      "explicacion": "Situação que é apresentada como perfeita ou ideal, muitas vezes de forma irreal.",
+      "ejemplo": "\"...essa visão idílica costuma colidir com uma realidade pragmática.\""
+    },
+    {
+      "termino": "Neurálgico",
+      "explicacion": "Ponto ou aspecto que é vital, crítico ou central em uma questão.",
+      "ejemplo": "\"...surge uma questão neurálgica.\""
+    },
+    {
+      "termino": "Inerentes",
+      "explicacion": "Qualidade que é própria de algo e que não pode ser separada dele.",
+      "ejemplo": "\"...escondendo os vieses inerentes aos dados.\""
+    },
+    {
+      "termino": "Empatia",
+      "explicacion": "Capacidade humana de compreender e compartilhar os sentimentos dos outros.",
+      "ejemplo": "\"...habilidades irremediavelmente humanas: a empatia.\""
+    },
+    {
+      "termino": "Obsoletos",
+      "explicacion": "Que deixou de ser útil ou que foi superado por algo mais moderno.",
+      "ejemplo": "\"...trabalhadores que correm o risco de ficar obsoletos (contextual).\""
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Metamorfose",
+      "explicacion": "Transformação profunda que muda a essência ou forma de algo.",
+      "ejemplo": "\"...constitui uma metamorfose estrutural do conceito de trabalho.\""
+    },
+    {
+      "termino": "Governança",
+      "explicacion": "Arte ou maneira de governar que busca a eficácia e o consenso.",
+      "ejemplo": "\"...o debate deve se concentrar na governança.\""
+    },
+    {
+      "termino": "Explicabilidade",
+      "explicacion": "Qualidade de um sistema complexo de ser compreendido e explicado por humanos.",
+      "ejemplo": "\"...diretrizes que obriguem a explicabilidade dos sistemas.\""
+    },
+    {
+      "termino": "Viés",
+      "explicacion": "Erro sistemático ou preconceito que afeta a neutralidade de um processo.",
+      "ejemplo": "\"...escondendo os vieses inerentes aos dados.\""
+    },
+    {
+      "termino": "Ubiquidade",
+      "explicacion": "Capacidade de estar presente em todos os lugares ao mesmo tempo.",
+      "ejemplo": "\"...a velocidade e a ubiquidade dos sistemas atuais.\""
+    },
+    {
+      "termino": "Carrasco",
+      "explicacion": "Pessoa ou coisa que atormenta ou destrói algo de forma cruel.",
+      "ejemplo": "\"...que a eficiência nunca se torne o carrasco do bem-estar.\""
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Em outras palavras",
+      "explicacion": "Função de reformulação explicativa para esclarecer um conceito anterior.",
+      "ejemplo": "\"Em outras palavras, o problema é a opacidade...\""
+    },
+    {
+      "termino": "Para falar a verdade",
+      "explicacion": "Função de reforço argumentativo que enfatiza a sinceridade do que é afirmado.",
+      "ejemplo": "\"Para falar a verdade, existe atualmente uma zona de sombra legal.\""
+    },
+    {
+      "termino": "Em resumo",
+      "explicacion": "Função de síntese recapitulativa para condensar as ideias expostas.",
+      "ejemplo": "\"Em resumo (contextual), a tecnologia deve estar subordinada à dignidade.\""
+    },
+    {
+      "termino": "Em definitivo",
+      "explicacion": "Função conclusiva que apresenta a resolução final de um raciocínio.",
+      "ejemplo": "\"Em definitivo, o futuro do trabalho não é um destino inevitável.\""
+    }
+  ],
+  "palabras_clave": [
+    "Algoritmo",
+    "trabalho",
+    "ética",
+    "automação",
+    "governança",
+    "transparência",
+    "viés",
+    "tecnologia",
+    "legislação",
+    "dignidade",
+    "produtividade",
+    "eficiência",
+    "sociedade",
+    "futuro",
+    "inteligência artificial",
+    "direitos trabalhistas"
+  ],
+  "narrativa": ""
+}

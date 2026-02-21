@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "titulo_historia": "Analyse Linguistique",
+    "autor": "Sistema Automatizado",
+    "fecha": "2026-02-21"
+  },
+  "titulo": "Analyse Linguistique",
+  "conectores_logicos": [
+    {
+      "termino": "Pour commencer",
+      "explicacion": "Marqueur métadiscursif d'ouverture pour initier le développement d'un texte complexe.",
+      "ejemplo": "\"Pour commencer, il est impératif de s'éloigner des discours binaires...\""
+    },
+    {
+      "termino": "Bien que / Même si",
+      "explicacion": "Connecteur concessif qui admet un fait avant de présenter une nuance ou un contraste fort.",
+      "ejemplo": "\"Bien que l'automatisation ait été une constante historique... la vitesse actuelle est sans précédent.\""
+    },
+    {
+      "termino": "Néanmoins / Toutefois",
+      "explicacion": "Connecteur contre-argumentatif formel pour introduire une opposition à la thèse précédente.",
+      "ejemplo": "\"Néanmoins, cette vision idyllique entre souvent en collision avec une réalité pragmatique...\""
+    },
+    {
+      "termino": "À propos",
+      "explicacion": "Marqueur de digression utilisé pour introduire une information incidente ou tangentielle pertinente.",
+      "ejemplo": "\"À propos, diverses recherches ont démontré que la supervision constante génère du stress...\""
+    },
+    {
+      "termino": "En ce qui concerne",
+      "explicacion": "Marqueur métadiscursif de focalisation qui délimite le sous-thème qui va être traité.",
+      "ejemplo": "\"En ce qui concerne les cadres réglementaires, il est urgent que les États dépassent la simple observation.\""
+    },
+    {
+      "termino": "Au bout du compte / En fin de compte",
+      "explicacion": "Marqueur récapitulatif qui introduit une justification basée sur une réalité ultime ou essentielle.",
+      "ejemplo": "\"Au bout du compte, le progrès n'a pas de sens si le prix à payer est la déshumanisation.\""
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "Se jouer / Se décider",
+      "explicacion": "Verbe qui indique que quelque chose est en train de se résoudre ou de se discuter dans un domaine spécifique.",
+      "ejemplo": "\"...ce qui se joue dans les centres de données n'est pas seulement l'optimisation...\""
+    },
+    {
+      "termino": "Perpétuer",
+      "explicacion": "Faire que quelque chose, surtout quelque chose de mauvais, dure longtemps ou soit éternel.",
+      "ejemplo": "\"...garantir que le logiciel ne perpétue pas les injustices historiques.\""
+    },
+    {
+      "termino": "Se retrancher derrière",
+      "explicacion": "Verbe pronominal qui indique utiliser une raison ou un prétexte pour éviter une responsabilité.",
+      "ejemplo": "\"...les entreprises ont tendance à se retrancher derrière la prétendue neutralité de la technique.\""
+    },
+    {
+      "termino": "Dépasser / Transcender",
+      "explicacion": "Aller au-delà des limites habituelles ou de ce qui est considéré comme normal.",
+      "ejemplo": "\"...il est urgent que les États dépassent la simple observation.\""
+    },
+    {
+      "termino": "Reproduire / Imiter",
+      "explicacion": "Capacité de reproduire ou d'imiter exactement une action ou une fonction.",
+      "ejemplo": "\"...compétences que la machine puisse reproduire avec plus d'efficacité.\""
+    },
+    {
+      "termino": "Se résigner",
+      "explicacion": "Accepter une situation négative de façon passive en considérant qu'on ne peut pas la changer.",
+      "ejemplo": "\"...ce n'est pas un destin inévitable auquel nous devrions nous résigner.\""
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "Inédite",
+      "explicacion": "Qui se produit pour la première fois ou qui n'a pas de précédents connus.",
+      "ejemplo": "\"...vitesse et ubiquité qui sont sans précédent inédit (métamorphose).\""
+    },
+    {
+      "termino": "Idyllique",
+      "explicacion": "Situation qui est présentée comme parfaite ou idéale, souvent de façon irréaliste.",
+      "ejemplo": "\"...cette vision idyllique entre souvent en collision avec une réalité pragmatique.\""
+    },
+    {
+      "termino": "Névralgique",
+      "explicacion": "Point ou aspect qui est vital, critique ou central dans une affaire.",
+      "ejemplo": "\"...surgit une question névralgique.\""
+    },
+    {
+      "termino": "Inhérents",
+      "explicacion": "Qualité qui est propre à quelque chose et qu'on ne peut pas en séparer.",
+      "ejemplo": "\"...en cachant les biais inhérents aux données.\""
+    },
+    {
+      "termino": "Empathie",
+      "explicacion": "Capacité humaine de comprendre et de partager les sentiments des autres.",
+      "ejemplo": "\"...compétences irréductiblement humaines : l'empathie.\""
+    },
+    {
+      "termino": "Obsolètes",
+      "explicacion": "Qui a cessé d'être utile ou qui a été dépassé par quelque chose de plus moderne.",
+      "ejemplo": "\"...travailleurs qui courent le risque de devenir obsolètes (contextuel).\""
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Métamorphose",
+      "explicacion": "Transformation profonde qui change l'essence ou la forme de quelque chose.",
+      "ejemplo": "\"...constitue une métamorphose structurelle du concept de travail.\""
+    },
+    {
+      "termino": "Gouvernance",
+      "explicacion": "Art ou manière de gouverner qui cherche l'efficacité et le consensus.",
+      "ejemplo": "\"...le débat doit se centrer sur la gouvernance.\""
+    },
+    {
+      "termino": "Explicabilité",
+      "explicacion": "Qualité d'un système complexe à être compris et expliqué par des humains.",
+      "ejemplo": "\"...des directives qui obligent à l'explicabilité des systèmes.\""
+    },
+    {
+      "termino": "Biais",
+      "explicacion": "Erreur systématique ou préjugé qui affecte la neutralité d'un processus.",
+      "ejemplo": "\"...en cachant les biais inhérents aux données.\""
+    },
+    {
+      "termino": "Ubiquité",
+      "explicacion": "Capacité d'être présent partout en même temps.",
+      "ejemplo": "\"...la vitesse et l'ubiquité des systèmes actuels.\""
+    },
+    {
+      "termino": "Bourreau",
+      "explicacion": "Personne ou chose qui tourmente ou détruit quelque chose de façon cruelle.",
+      "ejemplo": "\"...que l'efficacité ne devienne jamais le bourreau du bien-être.\""
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Autrement dit",
+      "explicacion": "Fonction de reformulation explicative pour clarifier un concept précédent.",
+      "ejemplo": "\"Autrement dit, le problème est l'opacité...\""
+    },
+    {
+      "termino": "À vrai dire",
+      "explicacion": "Fonction de renforcement argumentatif qui souligne la sincérité de ce qui est affirmé.",
+      "ejemplo": "\"À vrai dire, il existe actuellement une zone d'ombre légale.\""
+    },
+    {
+      "termino": "En résumé",
+      "explicacion": "Fonction de synthèse récapitulative pour condenser les idées exposées.",
+      "ejemplo": "\"En résumé (contextuel), la technologie doit être subordonnée à la dignité.\""
+    },
+    {
+      "termino": "En définitive",
+      "explicacion": "Fonction conclusive qui présente la résolution finale d'un raisonnement.",
+      "ejemplo": "\"En définitive, l'avenir du travail n'est pas un destin inévitable.\""
+    }
+  ],
+  "palabras_clave": [
+    "Algorithme",
+    "travail",
+    "éthique",
+    "automatisation",
+    "gouvernance",
+    "transparence",
+    "biais",
+    "technologie",
+    "législation",
+    "dignité",
+    "productivité",
+    "efficacité",
+    "société",
+    "avenir",
+    "intelligence artificielle",
+    "droits des travailleurs"
+  ],
+  "narrativa": ""
+}

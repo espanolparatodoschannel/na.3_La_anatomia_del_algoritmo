@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "titulo_historia": "Sprachanalyse",
+    "autor": "Automatisiertes System",
+    "fecha": "2026-02-21"
+  },
+  "titulo": "Sprachanalyse",
+  "conectores_logicos": [
+    {
+      "termino": "Um zu beginnen",
+      "explicacion": "Metadiskursiver Eröffnungsmarker, um die Entwicklung eines komplexen Textes zu starten.",
+      "ejemplo": "\"Um zu beginnen, ist es zwingend notwendig, sich von binären Diskursen zu entfernen...\""
+    },
+    {
+      "termino": "Zwar",
+      "explicacion": "Konzessiver Konnektor, der eine Tatsache zugibt, bevor eine Einschränkung oder ein starker Kontrast präsentiert wird.",
+      "ejemplo": "\"Zwar war die Automatisierung eine historische Konstante... die heutige Geschwindigkeit ist jedoch beispiellos.\""
+    },
+    {
+      "termino": "Allerdings",
+      "explicacion": "Formaler gegenargumentativer Konnektor, um einen Widerspruch zur vorherigen These einzuführen.",
+      "ejemplo": "\"Allerdings prallt diese idyllische Vision oft auf eine pragmatische Realität...\""
+    },
+    {
+      "termino": "Übrigens",
+      "explicacion": "Digressionsmarker, der verwendet wird, um beiläufige oder tangente, aber relevante Informationen einzuführen.",
+      "ejemplo": "\"Übrigens haben verschiedene Untersuchungen gezeigt, dass ständige Überwachung Stress erzeugt...\""
+    },
+    {
+      "termino": "Was ... betrifft",
+      "explicacion": "Metadiskursiver Fokusmarker, der das zu behandelnde Unterthema eingrenzt.",
+      "ejemplo": "\"Was die regulatorischen Rahmenbedingungen betrifft, ist es dringend, dass Staaten über bloße Beobachtung hinausgehen.\""
+    },
+    {
+      "termino": "Letztendlich",
+      "explicacion": "Rekapitulativer Marker, der eine Begründung einführt, die auf einer letzten oder wesentlichen Realität basiert.",
+      "ejemplo": "\"Letztendlich hat der Fortschritt keinen Sinn, wenn der Preis die Entmenschlichung ist.\""
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "Ausgetragen werden",
+      "explicacion": "Verb, das anzeigt, dass etwas in einem bestimmten Bereich geklärt oder diskutiert wird.",
+      "ejemplo": "\"...worüber in den Rechenzentren entschieden wird, ist nicht nur die Optimierung...\""
+    },
+    {
+      "termino": "Perpetuieren",
+      "explicacion": "Etwas, besonders etwas Schlechtes, lange andauern lassen oder ewig machen.",
+      "ejemplo": "\"...sicherzustellen, dass die Software historische Ungerechtigkeiten nicht perpetuert.\""
+    },
+    {
+      "termino": "Sich hinter etwas verschanzen",
+      "explicacion": "Reflexives Verb, das anzeigt, dass man einen Grund oder Vorwand benutzt, um einer Verantwortung auszuweichen.",
+      "ejemplo": "\"...Unternehmen verschanzen sich oft hinter der angeblichen Neutralität der Technik.\""
+    },
+    {
+      "termino": "Überschreiten",
+      "explicacion": "Über die üblichen Grenzen oder das als normal Angesehene hinausgehen.",
+      "ejemplo": "\"...ist es dringend, dass Staaten die bloße Beobachtung überschreiten.\""
+    },
+    {
+      "termino": "Nachahmen / Replizieren",
+      "explicacion": "Fähigkeit, eine Handlung oder Funktion genau zu reproduzieren oder zu imitieren.",
+      "ejemplo": "\"...Fähigkeiten, die die Maschine mit größerer Effizienz nachahmen kann.\""
+    },
+    {
+      "termino": "Sich abfinden mit",
+      "explicacion": "Eine negative Situation passiv akzeptieren, weil man glaubt, sie nicht ändern zu können.",
+      "ejemplo": "\"...ist kein unvermeidliches Schicksal, mit dem wir uns abfinden müssen.\""
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "Beispiellos",
+      "explicacion": "Was zum ersten Mal geschieht oder keine bekannten Präzedenzfälle hat.",
+      "ejemplo": "\"...Geschwindigkeit und Allgegenwart, die beispiellos sind (Metamorphose).\""
+    },
+    {
+      "termino": "Idyllisch",
+      "explicacion": "Situation, die als perfekt oder ideal dargestellt wird, oft auf unrealistische Weise.",
+      "ejemplo": "\"...diese idyllische Vision prallt oft auf eine pragmatische Realität.\""
+    },
+    {
+      "termino": "Neuralgisch",
+      "explicacion": "Punkt oder Aspekt, der in einer Angelegenheit lebenswichtig, kritisch oder zentral ist.",
+      "ejemplo": "\"...taucht eine neuralgische Frage auf.\""
+    },
+    {
+      "termino": "Inhärent",
+      "explicacion": "Eigenschaft, die einer Sache eigen ist und nicht von ihr getrennt werden kann.",
+      "ejemplo": "\"...indem man die den Daten innewohnenden Verzerrungen verbirgt.\""
+    },
+    {
+      "termino": "Empathie",
+      "explicacion": "Menschliche Fähigkeit, die Gefühle anderer zu verstehen und zu teilen.",
+      "ejemplo": "\"...unverzichtbar menschliche Fähigkeiten: die Empathie.\""
+    },
+    {
+      "termino": "Veraltet",
+      "explicacion": "Was nicht mehr nützlich ist oder durch etwas Moderneres überholt wurde.",
+      "ejemplo": "\"...Arbeiter, die Gefahr laufen, veraltet zu werden (kontextuell).\""
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Metamorphose",
+      "explicacion": "Tiefgreifende Verwandlung, die das Wesen oder die Form von etwas verändert.",
+      "ejemplo": "\"...stellt eine strukturelle Metamorphose des Arbeitsbegriffs dar.\""
+    },
+    {
+      "termino": "Governance",
+      "explicacion": "Kunst oder Art des Regierens, die nach Wirksamkeit und Konsens strebt.",
+      "ejemplo": "\"...die Debatte muss sich auf die Governance konzentrieren.\""
+    },
+    {
+      "termino": "Erklärbarkeit",
+      "explicacion": "Qualität eines komplexen Systems, von Menschen verstanden und erklärt werden zu können.",
+      "ejemplo": "\"...Richtlinien, die die Erklärbarkeit der Systeme vorschreiben.\""
+    },
+    {
+      "termino": "Verzerrung / Bias",
+      "explicacion": "Systematischer Fehler oder Vorurteil, das die Neutralität eines Prozesses beeinflusst.",
+      "ejemplo": "\"...indem man die den Daten innewohnenden Verzerrungen verbirgt.\""
+    },
+    {
+      "termino": "Allgegenwart",
+      "explicacion": "Fähigkeit, überall gleichzeitig präsent zu sein.",
+      "ejemplo": "\"...die Geschwindigkeit und Allgegenwart der heutigen Systeme.\""
+    },
+    {
+      "termino": "Henker",
+      "explicacion": "Person oder Sache, die etwas auf grausame Weise quält oder zerstört.",
+      "ejemplo": "\"...dass Effizienz niemals zum Henker des Wohlbefindens wird.\""
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Anders gesagt",
+      "explicacion": "Funktion der erklärenden Reformulierung, um ein vorheriges Konzept zu klären.",
+      "ejemplo": "\"Anders gesagt, das Problem ist die Undurchsichtigkeit...\""
+    },
+    {
+      "termino": "Um die Wahrheit zu sagen",
+      "explicacion": "Argumentative Verstärkungsfunktion, die die Aufrichtigkeit der Aussage betont.",
+      "ejemplo": "\"Um die Wahrheit zu sagen, gibt es derzeit eine rechtliche Grauzone.\""
+    },
+    {
+      "termino": "Zusammengefasst",
+      "explicacion": "Rekapitulative Synthesefunktion, um die dargelegten Ideen zu verdichten.",
+      "ejemplo": "\"Zusammengefasst (kontextuell) muss die Technologie der Würde untergeordnet sein.\""
+    },
+    {
+      "termino": "Letztlich",
+      "explicacion": "Konklusive Funktion, die die endgültige Lösung einer Argumentation präsentiert.",
+      "ejemplo": "\"Letztlich ist die Zukunft der Arbeit kein unvermeidliches Schicksal.\""
+    }
+  ],
+  "palabras_clave": [
+    "Algorithmus",
+    "Arbeit",
+    "Ethik",
+    "Automatisierung",
+    "Governance",
+    "Transparenz",
+    "Bias",
+    "Technologie",
+    "Gesetzgebung",
+    "Würde",
+    "Produktivität",
+    "Effizienz",
+    "Gesellschaft",
+    "Zukunft",
+    "Künstliche Intelligenz",
+    "Arbeitsrechte"
+  ],
+  "narrativa": ""
+}
