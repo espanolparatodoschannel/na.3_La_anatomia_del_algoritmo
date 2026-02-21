@@ -153,17 +153,44 @@ window.speakText = function (text, lang = 'es') {
         utterance.pitch = 1.0;
 
         const voices = window.speechSynthesis.getVoices();
-        const esVoices = voices.filter(v => v.lang.startsWith(lang));
+        
+        // Filtrar voces por idioma base
+        let availableVoices = voices.filter(v => v.lang.startsWith(lang));
+        
+        if (availableVoices.length > 0) {
+            let preferredVoice = null;
 
-        if (esVoices.length > 0) {
-            // Buscamos voces de alta calidad por palabras clave
-            // Prioridad absoluta: Voces "Natural", "Neural", "Google", "Online"
-            const preferredVoice = esVoices.find(v => v.name.toLowerCase().includes('natural'))
-                || esVoices.find(v => v.name.toLowerCase().includes('neural'))
-                || esVoices.find(v => v.name.includes('Google'))
-                || esVoices.find(v => v.name.includes('Online'))
-                || esVoices.find(v => v.name.includes('Microsoft'))
-                || esVoices[0];
+            // Lógica específica para Español Latinoamericano si el idioma es 'es'
+            if (lang === 'es') {
+                // 1. Prioridad: Voces "Natural" o "Google" de México o Latinoamérica
+                const latinKeywords = ['mexico', 'latin', 'america', 'us', '419'];
+                
+                // Filtrar voces que parezcan latinas
+                const latinVoices = availableVoices.filter(v => {
+                    const name = v.name.toLowerCase();
+                    const langCode = v.lang.toLowerCase();
+                    return latinKeywords.some(keyword => name.includes(keyword) || langCode.includes(keyword)); 
+                });
+
+                if (latinVoices.length > 0) {
+                    // De las latinas, buscar las de mejor calidad
+                    preferredVoice = latinVoices.find(v => v.name.toLowerCase().includes('google') && v.name.toLowerCase().includes('us')) // Google US Spanish suele ser muy neutro
+                        || latinVoices.find(v => v.name.toLowerCase().includes('google') && v.name.toLowerCase().includes('mexico'))
+                        || latinVoices.find(v => v.name.toLowerCase().includes('natural')) 
+                        || latinVoices.find(v => v.name.toLowerCase().includes('neural'))
+                        || latinVoices[0];
+                }
+            }
+
+            // Fallback: Si no encontramos voz latina específica o el idioma no es 'es', usamos la lógica original mejorada
+            if (!preferredVoice) {
+                 preferredVoice = availableVoices.find(v => v.name.toLowerCase().includes('natural'))
+                || availableVoices.find(v => v.name.toLowerCase().includes('neural'))
+                || availableVoices.find(v => v.name.includes('Google'))
+                || availableVoices.find(v => v.name.includes('Online'))
+                || availableVoices.find(v => v.name.includes('Microsoft'))
+                || availableVoices[0];
+            }
 
             utterance.voice = preferredVoice;
             console.log(`TTS -> Usando voz: ${preferredVoice.name} (${preferredVoice.lang})`);

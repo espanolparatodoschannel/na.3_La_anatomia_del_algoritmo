@@ -9,7 +9,6 @@ function validateStoryData(data) {
         'verbos',
         'adjetivos',
         'sustantivos_clave',
-        'expresiones_idiomaticas',
         'funciones_comunicativas',
         'palabras_clave'
     ];
